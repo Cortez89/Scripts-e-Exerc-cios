@@ -1,0 +1,23 @@
+Introdução à cibersegurança - aula
+
+spearphising é para um alvo direcionado
+
+lolbins (pesquisar sobre)
+
+mitre attack (pesquisar sobre)
+
+Links utilizados na aula 
+
+https://wikileaks.org/ 
+https://owasp.org/Top10/
+https://haveibeenpwned.com/
+https://attack.mitre.org/
+https://mitre-attack.github.io/attack-navigator/
+Lista dos Filmes Citados
+
+Snowden: Herói ou Traidor - https://www.imdb.com/title/tt3774114/ 
+Hackers: Piratas de Computador https://www.imdb.com/title/tt0113243
+Takedown - Caçada Virtual - https://www.imdb.com/title/tt0159784/
+Mr. Robot: Sociedade Hacker -  https://www.imdb.com/title/tt4158110/
+
+
